@@ -6,7 +6,7 @@
 	<array>
 		<dict>
 			<key>PayloadCertificateFileName</key>
-			<string>LocketGoldCA.cer</string>
+			<string>toidayy.cer</string>
 			<key>PayloadContent</key>
 			<data>
 			MIIDUjCCAjqgAwIBAgIUHiZNwH8eb1sxz84sR589OlTHTk0wDQYJ
@@ -33,7 +33,7 @@
 			Ygi7VXAR/rAZjQlf/FZKnm2iOzVJHN/QVGMxQIl38TcFg08=
 			</data>
 			<key>PayloadDisplayName</key>
-			<string>Locket Gold 6in1 CA</string>
+			<string>toidayyy CA</string>
 			<key>PayloadIdentifier</key>
 			<string>com.locketgold.ca</string>
 			<key>PayloadType</key>
@@ -99,7 +99,7 @@
 				</array>
 			</dict>
 			<key>PayloadDisplayName</key>
-			<string>Locket Gold 6in1 DNS</string>
+			<string>toiday DNS</string>
 			<key>PayloadIdentifier</key>
 			<string>com.locketgold.dns</string>
 			<key>PayloadType</key>
@@ -113,7 +113,7 @@
 	<key>PayloadDescription</key>
 	<string>- k có gì đâu</string>
 	<key>PayloadDisplayName</key>
-	<string>Locket Gold 6in1</string>
+	<string>dcm nhìn cl</string>
 	<key>PayloadIdentifier</key>
 	<string>com.locketgold.config</string>
 	<key>PayloadOrganization</key>
