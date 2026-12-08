@@ -38,8 +38,6 @@
 			<string>com.locketgold.ca</string>
 			<key>PayloadType</key>
 			<string>com.apple.security.root</string>
-			<key>PayloadUUID</key>
-			<string>B2E8D93C-45AF-492B-A983-6D7E9F8A1B23</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 		</dict>
@@ -104,8 +102,6 @@
 			<string>com.locketgold.dns</string>
 			<key>PayloadType</key>
 			<string>com.apple.dnsSettings.managed</string>
-			<key>PayloadUUID</key>
-			<string>C3F9EA4D-56BA-4A3C-BA94-7E8F0A9B2C34</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 		</dict>
@@ -122,8 +118,6 @@
 	<false/>
 	<key>PayloadType</key>
 	<string>Configuration</string>
-	<key>PayloadUUID</key>
-	<string>A1F7C82B-349E-481A-9872-5C6D8E7F0A12</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>
